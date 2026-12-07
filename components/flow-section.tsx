@@ -3,44 +3,44 @@
 const steps = [
   {
     label: "STEP 01",
-    title: "お問い合わせ（オンライン）",
-    body: "現状のお困りごと・理想の姿・予算感などをざっくばらんにお聞きします。",
+    title: "無料相談（ヒアリング・課題整理）",
+    body: "現状のお困りごとや理想の状態をヒアリング。AIで解決できること、クリエイティブで解決できることを整理します。",
   },
   {
     label: "STEP 02",
-    title: "現状整理 & ラフな設計",
-    body: "業務フロー・使用ツール・データの流れを書き出し、「どこから手を付けるのが良さそうか」を一緒に決めます。",
+    title: "設計（目的／KPI／優先順位）",
+    body: "「何のためにやるか」を定義し、具体的な数値目標（KPI）と、着手すべき優先順位を明確化した全体設計図を描きます。",
   },
   {
     label: "STEP 03",
-    title: "詳細設計 & 実装",
-    body: "必要に応じてPoC（小さな実験）から実施し、確実に効果が出そうな部分から仕組み化していきます。",
+    title: "制作・実装（必要領域を一気通貫）",
+    body: "AI開発・Web制作・映像制作・マーケティングなど、必要な領域を横断して実装。分断のないシームレスな体験をつくります。",
   },
   {
     label: "STEP 04",
-    title: "運用フォロー & 改善",
-    body: "導入後もしばらくはチャットや定例でフォロー。現場の声を取り入れながら、少しずつ精度を高めます。",
+    title: "運用・改善（分析・次の打ち手）",
+    body: "リリースして終わりではありません。実際のデータを分析し、改善サイクルを回しながら、成果を最大化させます。",
   },
 ];
 
 export function FlowSection() {
   return (
-    <section className="border-b border-neutral-900/80">
+    <section className="border-b border-neutral-200 bg-white">
       <div className="section-inner py-10 md:py-14">
         <p className="section-eyebrow">FLOW</p>
         <h2 className="section-title">制作・導入の流れ</h2>
 
-        <ol className="mt-6 space-y-5 text-sm text-neutral-400">
+        <ol className="mt-6 space-y-5 text-sm text-neutral-600">
           {steps.map((step) => (
             <li
               key={step.label}
-              className="flex flex-col gap-2 border-l border-neutral-800 pl-4 md:flex-row md:gap-4"
+              className="flex flex-col gap-2 border-l-2 border-neutral-300 pl-4 md:flex-row md:gap-4"
             >
               <div className="text-[11px] uppercase tracking-[0.25em] text-neutral-500">
                 {step.label}
               </div>
               <div>
-                <p className="text-sm text-neutral-100 md:text-base">
+                <p className="text-sm text-neutral-900 md:text-base font-medium">
                   {step.title}
                 </p>
                 <p className="section-description mt-1">{step.body}</p>

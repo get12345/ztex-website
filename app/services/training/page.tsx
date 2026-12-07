@@ -1,33 +1,31 @@
 import { Metadata } from "next";
-import Image from "next/image";
-import { PricingSection } from "@/components/pricing-section";
-import { FAQSection } from "@/components/faq-section";
+import { ServiceFooterSections } from "@/components/service-footer-sections";
 
 export const metadata: Metadata = {
-  title: "AI人材育成・内製化支援 | 株式会社ZTEX",
+  title: "AI人材育成・内製化支援 | 株式会社SAND",
   description: "一時的なツール導入で終わらせず、現場社員がAIを使いこなせる状態まで伴走。「自走できる組織」への変革を促し、長期的な競争力を高めます。",
 };
 
 const faqs = [
   {
     question: "ITスキルが高くない社員でもついていけますか？",
-    answer: "はい、大丈夫です。参加者のスキルレベルに合わせて、用語の解説からハンズオンの難易度まで調整いたします。まずは「AIを触ってみる」ところから始め、徐々に実務への応用へとステップアップしていきます。",
+    answer: "はい、大丈夫です。\n参加者のスキルレベルに合わせて、用語の解説からハンズオンの難易度まで調整いたします。\nまずは「AIを触ってみる」ところから始め、徐々に実務への応用へとステップアップしていきます。",
   },
   {
     question: "オンライン（Zoom等）での研修は可能ですか？",
-    answer: "可能です。ZoomやTeams、Google Meetを用いたオンライン研修の実績も多数ございます。画面共有を活用したハンズオンや、アーカイブ動画の提供も可能です。",
+    answer: "可能です。\nZoomやTeams、Google Meetを用いたオンライン研修の実績も多数ございます。\n画面共有を活用したハンズオンや、アーカイブ動画の提供も可能です。",
   },
   {
     question: "助成金（人材開発支援助成金など）は利用できますか？",
-    answer: "はい、カリキュラムの内容や時間数によっては、リスキリング関連の助成金対象となる場合があります。申請に必要な書類作成のサポートも提携社労士を通じてご案内可能ですので、ご相談ください。",
+    answer: "はい、カリキュラムの内容や時間数によっては、リスキリング関連の助成金対象となる場合があります。\n申請に必要な書類作成のサポートも提携社労士を通じてご案内可能ですので、ご相談ください。",
   },
   {
     question: "少人数（数名）からの実施は可能ですか？",
-    answer: "可能です。少人数のチーム単位でのワークショップや、経営幹部層向けの集中講座など、規模感に合わせてプランニングいたします。",
+    answer: "可能です。\n少人数のチーム単位でのワークショップや、経営幹部層向けの集中講座など、規模感に合わせてプランニングいたします。",
   },
   {
     question: "研修後のフォローアップはありますか？",
-    answer: "はい、研修は「やりっぱなし」では効果が薄れてしまいます。研修後のQA対応（チャットサポート）や、実際の業務でAIを使ってみて出てきた課題に対するフィードバック会など、定着支援も行っています。",
+    answer: "はい、研修は「やりっぱなし」では効果が薄れてしまいます。\n研修後のQA対応（チャットサポート）や、実際の業務でAIを使ってみて出てきた課題に対するフィードバック会など、定着支援も行っています。",
   },
 ];
 
@@ -38,8 +36,8 @@ export default function TrainingPage() {
     name: "AI人材育成・内製化支援",
     provider: {
       "@type": "Organization",
-      name: "株式会社ZTEX",
-      url: "https://ztex-japan.com",
+      name: "株式会社SAND",
+      url: "https://sand-sendai.com",
     },
     description: "現場社員がAIを使いこなせる状態まで伴走。「自走できる組織」への変革を促します。",
     areaServed: "JP",
@@ -92,17 +90,6 @@ export default function TrainingPage() {
           「自走できる組織」への変革を促し、長期的な競争力を高めます。
           ChatGPT / Claude / Gemini などの基礎から、社内業務に落とし込むワークショップまで設計します。
         </p>
-
-        <div className="mt-8 md:mt-12 aspect-video w-full overflow-hidden rounded-xl border border-neutral-800 relative">
-          <Image
-            src="/images/kyouiku.jpeg"
-            alt="AI Training & Reskilling Program"
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 800px"
-            priority
-          />
-        </div>
 
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           <div className="rounded-xl border border-neutral-800 bg-neutral-900/30 p-6">
@@ -202,9 +189,11 @@ export default function TrainingPage() {
         </div>
       </div>
 
-      {/* 下：このプログラム専用のプラン & FAQ */}
-      <PricingSection />
-      <FAQSection items={faqs} />
+      <div className="bg-white text-neutral-900 border-t border-neutral-200">
+        <div className="max-w-7xl mx-auto px-4 md:px-6 py-6">
+          <ServiceFooterSections serviceId="training" />
+        </div>
+      </div>
     </div>
   );
 }

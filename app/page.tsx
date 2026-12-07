@@ -1,39 +1,29 @@
 import { Metadata } from "next";
-import { Hero } from "@/components/hero";
+import { HeroSection } from "@/components/HeroSection";
 import { MissionSection } from "@/components/mission-section";
 import { ServicesSection } from "@/components/services-section";
-import { CasesSection } from "@/components/cases-section";
 import { StrengthsSection } from "@/components/strengths-section";
 import { FlowSection } from "@/components/flow-section";
 import { ContactSection } from "@/components/contact-section";
-import { TechStack } from "@/components/tech-stack";
 import { FAQSection } from "@/components/faq-section";
 import { ScrollAnimation } from "@/components/ui/scroll-animation";
 
 export const metadata: Metadata = {
-  title: "株式会社ZTEX | 技術を経営の確かな推進力に。",
-  description: "AI導入・AXコンサルティングの株式会社ZTEX（ジーテックス）。業務自動化から高度AI実装、AI人材育成まで、経営課題を解決する「実利ある技術」を提供します。",
+  title: "株式会社SAND | 小さな信頼を積み、大きな挑戦を共に",
+  description: "AI活用・クリエイティブ・マーケ支援を一気通貫で。株式会社SANDは、Web制作・映像制作・YouTube運用・ライブコマースまで、企業の成長をトータルサポートします。",
 };
 
 export default function Page() {
   return (
     <>
-      <Hero />
+      <HeroSection />
 
       <ScrollAnimation delay={0.2}>
-        <TechStack />
-      </ScrollAnimation>
-
-      <ScrollAnimation>
         <MissionSection />
       </ScrollAnimation>
 
       <ScrollAnimation>
         <ServicesSection />
-      </ScrollAnimation>
-
-      <ScrollAnimation>
-        <CasesSection />
       </ScrollAnimation>
 
       <ScrollAnimation>

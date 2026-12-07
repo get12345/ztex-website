@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://ztex-japan.com'
+    const baseUrl = 'https://sand-sendai.com'
 
     return [
         {

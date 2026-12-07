@@ -16,11 +16,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!term) return { title: "Not Found" };
 
     return {
-        title: `${term.term}の意味とは？ | ZTEX AI用語集`,
+        title: `${term.term}の意味とは？ | SAND AI用語集`,
         description: term.definition,
         openGraph: {
             type: "article",
-            title: `${term.term}の意味とは？ | 株式会社ZTEX`,
+            title: `${term.term}の意味とは？ | 株式会社SAND`,
             description: term.definition,
         },
     };
@@ -47,8 +47,8 @@ export default function GlossaryDetailPage({ params }: Props) {
         description: term.definition,
         inDefinedTermSet: {
             "@type": "DefinedTermSet",
-            name: "ZTEX AI/AX Glossary",
-            url: "https://ztex-japan.com/glossary",
+            name: "SAND AI/AX Glossary",
+            url: "https://sand-sendai.com/glossary",
         },
         sameAs: term.sameAs,
     };
@@ -111,8 +111,8 @@ export default function GlossaryDetailPage({ params }: Props) {
                 <div className="mt-20 text-center">
                     <div className="inline-block rounded-2xl border border-neutral-800 bg-neutral-950 p-8">
                         <h3 className="text-lg font-semibold text-white mb-2">「{term.term}」の自社活用にお悩みですか？</h3>
-                        <p className="text-neutral-400 text-sm mb-6 max-w-md mx-auto">
-                            ZTEXでは、{term.term}を含む最新技術を、御社の経営課題に合わせて実装までサポートします。
+                         <p className="text-neutral-400 text-sm mb-6 max-w-md mx-auto">
+                            SANDでは、{term.term}を含む最新技術を、御社の経営課題に合わせて実装までサポートします。
                         </p>
                         <Button asChild className="rounded-full bg-white text-black hover:bg-neutral-200 px-8">
                             <Link href="/contact">無料相談を申し込む</Link>

@@ -1,6 +1,5 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
 import nodemailer from "nodemailer";
 
 /**
@@ -36,7 +35,7 @@ export async function submitContact(formData: FormData) {
     return { success: false, error: "セキュリティ検証中にエラーが発生しました。" };
   }
 
-  console.log("SOFT FRAME contact:", { name, email, phone, category, message });
+  console.log("SAND contact:", { name, email, phone, category, message });
   console.log("Env check:", {
     user: process.env.GMAIL_USER ? "Set" : "Not Set",
     pass: process.env.GMAIL_APP_PASSWORD ? "Set" : "Not Set"
@@ -47,15 +46,15 @@ export async function submitContact(formData: FormData) {
   const transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
-      user: process.env.GMAIL_USER, // info@ztex-japan.com (Primary)
+      user: process.env.GMAIL_USER,
       pass: process.env.GMAIL_APP_PASSWORD,
     },
   });
 
   const mailOptions = {
-    from: "info@ztex-japan.com", // Send as alias
-    to: "info@ztex-japan.com",   // Send to info address
-    subject: `【ZTEX】お問い合わせ: ${category} (${name}様)`,
+    from: process.env.GMAIL_USER || "front@sand-sendai.com",
+    to: "front@sand-sendai.com",
+    subject: `【SAND】お問い合わせ: ${category} (${name}様)`,
     text: `
 Webサイトより新しいお問い合わせがありました。
 

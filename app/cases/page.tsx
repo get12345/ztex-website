@@ -4,8 +4,8 @@ import { casesData } from "@/lib/data";
 import { Badge } from "@/components/ui/badge";
 
 export const metadata: Metadata = {
-    title: "導入事例 | 株式会社ZTEX",
-    description: "ZTEXによるAI導入、業務自動化、生成AI活用の実績をご紹介します。",
+    title: "導入事例 | 株式会社SAND",
+    description: "SANDによるAI導入、業務自動化、生成AI活用の実績をご紹介します。",
 };
 
 export default function CasesPage() {
@@ -17,7 +17,7 @@ export default function CasesPage() {
                         CASES
                     </h1>
                     <p className="text-neutral-400">
-                        ZTEXの導入事例をご紹介します。
+                        SANDの導入事例をご紹介します。
                     </p>
                 </div>
 
@@ -49,14 +49,19 @@ export default function CasesPage() {
                                     </h2>
                                 </div>
 
-                                <p className="text-lg font-medium text-neutral-200">
-                                    {item.body}
-                                </p>
-
-                                <div className="border-t border-neutral-800 pt-4">
-                                    <p className="text-sm leading-relaxed text-neutral-400">
-                                        {item.detail}
-                                    </p>
+                                <div className="space-y-3 pt-2 text-sm">
+                                    <div className="bg-red-950/20 p-3 rounded border border-red-900/30">
+                                        <p className="text-[10px] text-red-400 font-bold mb-1">■ 課題</p>
+                                        <p className="text-xs text-neutral-300 leading-relaxed">{item.issue}</p>
+                                    </div>
+                                    <div className="bg-blue-950/20 p-3 rounded border border-blue-900/30">
+                                        <p className="text-[10px] text-blue-400 font-bold mb-1">■ 施策</p>
+                                        <p className="text-xs text-neutral-300 leading-relaxed">{item.measure}</p>
+                                    </div>
+                                    <div className="bg-emerald-950/20 p-3 rounded border border-emerald-900/30">
+                                        <p className="text-[10px] text-emerald-400 font-bold mb-1">■ 効果</p>
+                                        <p className="text-xs text-neutral-300 leading-relaxed">{item.effect}</p>
+                                    </div>
                                 </div>
                             </div>
                         </div>

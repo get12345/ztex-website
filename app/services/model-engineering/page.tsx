@@ -1,29 +1,27 @@
 import { Metadata } from "next";
-import Image from "next/image";
-import { PricingSection } from "@/components/pricing-section";
-import { FAQSection } from "@/components/faq-section";
+import { ServiceFooterSections } from "@/components/service-footer-sections";
 
 export const metadata: Metadata = {
-  title: "高度AI導入・技術顧問 | 株式会社ZTEX",
+  title: "高度AI導入・技術顧問 | 株式会社SAND",
   description: "LLMの専門的知見に基づき、貴社独自のAI環境を構築。モデルのチューニングやRAG構成の改善により、ビジネス特化の高精度なAIを実現します。",
 };
 
 const faqs = [
   {
     question: "社内にGPUサーバーが必要ですか？",
-    answer: "必ずしも必要ではありません。初期フェーズではAWSやGCPなどのクラウドGPU利用を推奨しています。機密性が極めて高く、オンプレミス環境が必須の場合のみ、ハードウェア選定からサポートいたします。",
+    answer: "必ずしも必要ではありません。\n初期フェーズではAWSやGCPなどのクラウドGPU利用を推奨しています。\n機密性が極めて高く、オンプレミス環境が必須の場合のみ、ハードウェア選定からサポートいたします。",
   },
   {
     question: "学習データ（社内文書）の整備ができていないのですが。",
-    answer: "ご安心ください。データのクレンジング（整形）作業からご支援します。PDF、Word、Excelなどが散在している状態でも、それらをAIが読み取れる形式に変換するパイプライン構築から承ります。",
+    answer: "ご安心ください。\nデータのクレンジング（整形）作業からご支援します。\nPDF、Word、Excelなどが散在している状態でも、それらをAIが読み取れる形式に変換するパイプライン構築から承ります。",
   },
   {
     question: "RAG（検索拡張）とファインチューニングの違いは何ですか？",
-    answer: "RAGは「カンニングペーパーを見ながら答える」仕組みで、最新情報や社内規定の参照に向いています。ファインチューニングは「脳みそを書き換える」仕組みで、特定の口調や回答フォーマットを覚えさせるのに向いています。目的に応じて使い分け、あるいは組み合わせます。",
+    answer: "RAGは「カンニングペーパーを見ながら答える」仕組みで、最新情報や社内規定の参照に向いています。\nファインチューニングは「脳みそを書き換える」仕組みで、特定の口調や回答フォーマットを覚えさせるのに向いています。\n目的に応じて使い分け、あるいは組み合わせます。",
   },
   {
     question: "オープンソースモデル（Llama等）の商用利用は安全ですか？",
-    answer: "はい。各モデルのライセンス（Apache 2.0やLlama Community License等）を厳密に確認し、商用利用可能なモデルのみを選定・採用します。ライセンスリスクのない安全な開発を行います。",
+    answer: "はい。\n各モデルのライセンス（Apache 2.0やLlama Community License等）を厳密に確認し、商用利用可能なモデルのみを選定・採用します。\nライセンスリスクのない安全な開発を行います。",
   },
 ];
 
@@ -34,8 +32,8 @@ export default function ModelEngineeringPage() {
     name: "高度AI導入・技術顧問",
     provider: {
       "@type": "Organization",
-      name: "株式会社ZTEX",
-      url: "https://ztex-japan.com",
+      name: "株式会社SAND",
+      url: "https://sand-sendai.com",
     },
     description: "LLMの専門的知見に基づき、貴社独自のAI環境を構築。RAGやFine-tuningによりビジネス特化の高精度なAIを実現。",
     areaServed: "JP",
@@ -88,17 +86,6 @@ export default function ModelEngineeringPage() {
           ※RLHF/LoRA等の高度技術も踏まえ、セキュリティと実益を兼ね備えた最適解を提案します。
           モデルの「中身」に踏み込んだチューニングを行い、目的に特化した高精度なAIを一緒に作り込みます。
         </p>
-
-        <div className="mt-8 md:mt-12 aspect-video w-full overflow-hidden rounded-xl border border-neutral-800 relative">
-          <Image
-            src="/images/kouseido.jpeg"
-            alt="AI Model Engineering Lab"
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 800px"
-            priority
-          />
-        </div>
 
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           <div className="rounded-xl border border-neutral-800 bg-neutral-900/30 p-6">
@@ -196,8 +183,11 @@ export default function ModelEngineeringPage() {
         </div>
       </div>
 
-      <PricingSection type="consult" />
-      <FAQSection items={faqs} />
+      <div className="bg-white text-neutral-900 border-t border-neutral-200">
+        <div className="max-w-7xl mx-auto px-4 md:px-6 py-6">
+          <ServiceFooterSections serviceId="model-engineering" />
+        </div>
+      </div>
     </div>
   );
 }

@@ -1,10 +1,8 @@
 import { Metadata } from "next";
-import Image from "next/image";
-import { PricingSection } from "@/components/pricing-section";
-import { FAQSection } from "@/components/faq-section";
+import { ServiceFooterSections } from "@/components/service-footer-sections";
 
 export const metadata: Metadata = {
-  title: "生成AI活用ブランディング・制作 | 株式会社ZTEX",
+  title: "生成AI活用ブランディング・制作 | 株式会社SAND",
   description: "最新の生成AI技術を駆使し、高品質なクリエイティブを迅速に制作。動画、画像、SNSコンテンツなど、広報・販促コストを抑えつつ認知拡大を支援します。",
 };
 
@@ -25,17 +23,6 @@ export default function CreativeIntelligencePage() {
           広報・販促活動におけるコストパフォーマンスを最大化し、認知拡大に貢献します。
           コンセプトづくりからビジュアル生成、動画構成、納品フォーマット設計まで一気通貫でサポートします。
         </p>
-
-        <div className="mt-8 md:mt-12 aspect-video w-full overflow-hidden rounded-xl border border-neutral-800 relative">
-          <Image
-            src="/images/media.jpeg"
-            alt="AI Creative Intelligence Studio"
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 800px"
-            priority
-          />
-        </div>
 
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           <div className="rounded-xl border border-neutral-800 bg-neutral-900/30 p-6">
@@ -133,8 +120,11 @@ export default function CreativeIntelligencePage() {
         </div>
       </div>
 
-      <PricingSection type="consult" />
-      <FAQSection />
+      <div className="bg-white text-neutral-900 border-t border-neutral-200">
+        <div className="max-w-7xl mx-auto px-4 md:px-6 py-6">
+          <ServiceFooterSections serviceId="creative-intelligence" />
+        </div>
+      </div>
     </div>
   );
 }

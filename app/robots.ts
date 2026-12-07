@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: '/api/',
         },
-        sitemap: 'https://ztex-japan.com/sitemap.xml',
+        sitemap: 'https://sand-sendai.com/sitemap.xml',
     }
 }

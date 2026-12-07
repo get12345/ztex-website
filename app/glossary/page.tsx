@@ -4,7 +4,7 @@ import { glossaryTerms } from "@/lib/glossary-data";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-    title: "AI/AX用語集 | 株式会社ZTEX",
+    title: "AI/AX用語集 | 株式会社SAND",
     description:
         "AIトランスフォーメーション（AX）、RAG、エージェントAIなど、最新のAI技術に関する専門用語をわかりやすく解説します。",
 };

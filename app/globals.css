@@ -161,7 +161,8 @@
 /* === SOFT FRAME base styles === */
 @layer base {
   body {
-    @apply bg-black text-white antialiased;
+    /* Changed to white background and black/dark text for Light Mode */
+    @apply bg-white text-neutral-900 antialiased;
   }
 
   * {
@@ -192,7 +193,8 @@
 
 /* 本文 */
 .section-description {
-  @apply text-sm md:text-[15px] text-neutral-400 leading-relaxed;
+  /* Changed text color to neutral-600 for readability on white */
+  @apply text-sm md:text-[15px] text-neutral-600 leading-relaxed;
 }
 
 /* Infinite Scroll Animation */
